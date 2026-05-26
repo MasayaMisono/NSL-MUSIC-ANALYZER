@@ -1,0 +1,8 @@
+{
+  "name": "Audio Commentary & Metadata Analyzer",
+  "description": "Upload a song or record audio from your microphone to generate detailed commentary and analysis metadata in both English and Japanese using Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
